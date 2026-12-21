@@ -398,7 +398,7 @@ redirect_from:
     <h3>Let's connect</h3>
     <p>I'm always happy to discuss neuroimaging, longitudinal research, and brain &amp; cognitive aging — whether for collaboration, a question, or just a good scientific conversation.</p>
     <div class="links">
-      <a href="mailto:ademgashi@unige.ch">Email</a>
+      <a href="mailto:adem.gashi@unige.ch">Email</a>
       <a href="https://orcid.org/0009-0000-1872-9391" target="_blank" rel="noopener">ORCID</a>
       <a href="https://scholar.google.com/citations?user=IXUL7KIAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
       <a href="https://www.linkedin.com/in/adem-gashi" target="_blank" rel="noopener">LinkedIn</a>
