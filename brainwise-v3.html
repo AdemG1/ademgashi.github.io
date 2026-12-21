@@ -33,8 +33,8 @@ section{padding:68px 0;scroll-margin-top:70px}section.alt{background:var(--stage
 .stage{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:16px;align-items:start;padding-bottom:40px}.pan .chips{gap:6px;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--rule)}@media(min-width:961px){.pan .chips button{min-height:36px;padding:3px 10px;font-size:14px}}
 @media(max-width:960px){.stage{grid-template-columns:minmax(0,1fr)}.stage .box{position:relative;top:0}}
 .box{border:1px solid var(--rule);box-shadow:0 12px 35px -26px #1e3a5f;position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0f1d31;color:#eef3f9}
-.view{position:relative;height:calc(var(--vh) - 394px);min-height:380px;max-height:760px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;background:radial-gradient(75% 70% at 50% 42%,#34557f 0%,#1b3250 52%,#0f1d31 100%)}
-.view.low{height:calc(var(--vh) - 450px);min-height:340px}.view.drag{cursor:grabbing}.view.hit{cursor:pointer}
+.view{position:relative;height:calc(var(--vh) - 434px);min-height:380px;max-height:760px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;background:radial-gradient(75% 70% at 50% 42%,#34557f 0%,#1b3250 52%,#0f1d31 100%)}
+.view.low{height:calc(var(--vh) - 490px);min-height:340px}.view.drag{cursor:grabbing}.view.hit{cursor:pointer}
 @media(max-width:960px){.view,.view.low{height:min(104vw,calc(var(--vh)*.6));min-height:340px}}
 #gl,#wires{position:absolute;inset:0;width:100%;height:100%;display:block}#wires{pointer-events:none}#wires line{stroke:#fff;stroke-opacity:.6;stroke-width:1.2}#wires circle{fill:#fff}
 #load{position:absolute;inset:0;display:grid;place-items:end center;background:url(/images/brainwise-start.jpg) center/auto 100% no-repeat;text-align:center;padding:24px;color:#c3d0e0;pointer-events:none}
@@ -47,11 +47,11 @@ section{padding:68px 0;scroll-margin-top:70px}section.alt{background:var(--stage
 #tip{position:absolute;pointer-events:none;background:#fff;color:#22282b;border-radius:6px;padding:4px 9px;font-size:14px;font-weight:700;transform:translate(14px,-120%);white-space:nowrap}
 #wipe{position:absolute;top:0;bottom:0;width:44px;margin-left:-22px;cursor:ew-resize;touch-action:none;display:grid;place-items:center}#wipe::before{content:"";position:absolute;top:0;bottom:0;left:21px;width:2px;background:#fff}#wipe i{position:relative;width:44px;height:44px;border-radius:50%;background:#fff;color:#b04a3a;display:grid;place-items:center;box-shadow:0 2px 14px #0008}#wipe span{position:absolute;bottom:14px;background:#fff;color:#22282b;font-weight:700;border-radius:6px;padding:3px 10px;font-size:15px}#wA{right:32px}#wB{left:32px}
 .hint{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:14px;color:#c9d5e4;pointer-events:none;transition:opacity .4s}
-#capb{position:absolute;left:10px;bottom:10px;min-height:44px;max-width:calc(100% - 20px);padding:6px 14px;border-radius:8px;border:0;background:#fff;color:#22282b;font-size:14px;text-align:left}#capb b{color:#b04a3a}@media(min-width:961px){#capb{display:none}}@media(max-width:960px){.hint{bottom:60px}#wipe #wA,#wipe #wB{bottom:66px}.tw #tour{position:static;transform:none;width:auto;margin:10px}}@media(max-width:560px){.mom span:nth-child(even){display:none}}
+#capb{position:absolute;left:10px;bottom:10px;min-height:44px;max-width:calc(100% - 20px);padding:6px 14px;border-radius:8px;border:0;background:#fff;color:#22282b;font-size:14px;text-align:left}#capb b{color:#b04a3a}@media(min-width:961px){#capb{display:none}}@media(max-width:960px){.hint{bottom:60px}#wipe #wA,#wipe #wB{bottom:66px}.tw #tour{position:static;transform:none;width:auto;margin:10px}}
 .view::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:110px;background:linear-gradient(#0f1d31cc,#0f1d3100);pointer-events:none}.age,.views,#tags,#wipe,#tip,#capb{z-index:2}
 .cutbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 14px;background:#1a3252;font-size:14px}.seg{display:flex;border:1px solid #ffffff2e;border-radius:8px;overflow:hidden}.seg button{border:0;background:none;color:#eef3f9;min-height:44px;padding:4px 12px;font-size:14px}.seg button[aria-pressed=true]{background:#eef3f9;color:#13253d;font-weight:700}.cutbar label{flex:1 1 180px;display:flex;align-items:center;gap:12px}.cutbar label span{flex:none}
 input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;background:none}
-.dock{display:flex;gap:14px;align-items:center;padding:8px 18px 8px 12px;background:#152a45}.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#e58d7b;color:#2a120d;display:grid;place-items:center}.dock .ln{flex:1}.mom{position:relative;height:20px;margin:-8px 8px 0;font-size:13px;color:#afbfd3}.mom span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.dock{display:flex;gap:10px;align-items:center;padding:6px 10px 6px 12px;background:#152a45}.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#e58d7b;color:#2a120d;display:grid;place-items:center}.dock .ln{flex:1}#walk{position:relative;height:112px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;border-radius:10px;overflow:hidden}#walk.on{cursor:grabbing}#walk svg{position:absolute;inset:0;width:100%;height:100%;display:block}#walk input{position:absolute;inset:0;height:100%;opacity:0;pointer-events:none}#walk.kb{outline:3px solid #9bbce0;outline-offset:-3px}#wage{position:absolute;transform:translateX(-50%);background:#fff;color:#13253d;border-radius:12px;padding:1px 10px;font-size:15px;line-height:23px;font-variant-numeric:tabular-nums;box-shadow:0 2px 10px #0006;pointer-events:none;white-space:nowrap}#wage::before{content:"‹ "}#wage::after{content:" ›"}#wage::before,#wage::after{color:#b04a3a;font-weight:700}.pa,.pb{fill:none;stroke-width:3;stroke-linecap:round;stroke:#5d7797;stroke-dasharray:1 7}.pb{stroke:#ffd9a8;stroke-dasharray:none}.lb text{font:600 13px "Source Sans 3",sans-serif;fill:#c9d5e4;text-anchor:middle}.tree path{fill:none;stroke:#4d6787;stroke-width:1.7;stroke-linecap:round;transition:stroke .35s}.tree g{fill:#3c5879;opacity:.75;transition:fill .35s,opacity .35s}.tree.on path{stroke:#c9ab8e}.tree.on g{fill:var(--c);opacity:.94}
 .tw{position:relative;z-index:3}#tour{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(440px,calc(100% - 24px));background:#fff;color:#33393c;border-radius:12px;padding:16px 18px;box-shadow:0 12px 40px #0009;font-size:16px;line-height:1.45}#tour h3{color:#1a2332;font-size:24px;margin-bottom:4px}#tour p{margin:0 0 12px}#tour .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#tour .r small{margin-right:auto;color:#626b71;font-size:14px}#tour button{min-height:44px;padding:6px 14px;border-radius:8px;border:1px solid #d8dde3;background:#fff;color:#22282b;font-size:15px}#tour .go{background:#b04a3a;border-color:#b04a3a;color:#fff;font-weight:700}
 .pan{display:flex;flex-direction:column;gap:16px}.ctl,.info{border:1px solid var(--rule);border-radius:14px;background:var(--panel);padding:18px 20px}.ctl{background:var(--paper)}.ctl h3{font:700 12px/1.3 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}.ctl .g+.g{margin-top:14px}
 .tg{display:flex;flex-wrap:wrap;gap:7px}.tg button,.chips button{min-height:44px;padding:6px 13px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);font-size:15px}.tg button:hover,.chips button:hover{border-color:var(--primary)}.tg button[aria-pressed=true],.chips button.on{background:var(--navy);border-color:var(--navy);color:var(--panel)}
@@ -65,9 +65,9 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;backgroun
 <nav class="jump" aria-label="Brainwise"><div class="wrap" id="jump"></div></nav></header>
 <main>
 <style>
-.life{padding:22px 26px 18px;margin:16px 0 0}.lh{row-gap:12px;display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:16px}.lh h2{font-size:clamp(27px,3vw,36px);margin:6px 0 0}.lh .eye b{color:var(--ink)}
-.stg{display:flex;flex-wrap:wrap;gap:6px}.stg button{min-height:44px;min-width:44px;padding:6px 13px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);font-size:15px}.stg button:hover:enabled{border-color:var(--primary)}.stg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--panel)}.stg button:disabled{opacity:.35;cursor:default}
-.l3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 26px;padding:16px 0;min-height:350px}.l3 h3{font:700 12px/1.3 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}.l3 p{margin:0;font-size:16px;line-height:1.5}
+.life{padding:22px 26px 18px;margin:16px 0 0}.lh{display:flex;gap:14px 20px;align-items:end;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:16px}.lh h2{font-size:clamp(27px,3vw,36px);margin:6px 0 0}.lh .eye b{color:var(--ink)}
+.stg{display:flex;flex:none;gap:6px}.stg button{min-height:44px;min-width:44px;padding:6px 13px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);font-size:15px}.stg button:hover:enabled{border-color:var(--primary)}.stg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--panel)}.stg button:disabled{opacity:.35;cursor:default}
+.l3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 26px;padding:16px 0;min-height:0}.l3 h3{font:700 12px/1.3 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}.l3 p{margin:0;font-size:16px;line-height:1.5}
 .lf{border-top:1px solid var(--rule);padding-top:12px;font-size:14px;color:var(--muted);line-height:1.5}.lf p{margin:0 0 4px}.lf b{color:var(--ink)}.life details p{font-size:15px;max-width:800px}.life details summary{font-size:15px}
 @media(max-width:860px){.l3{grid-template-columns:minmax(0,1fr);min-height:0}.life{padding:18px 18px 12px}}
 </style>
@@ -84,7 +84,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;backgroun
   <div class="tw"><div id="tour" hidden role="dialog" aria-live="polite"></div></div>
   <div class="views" id="views"><button data-v="side" data-t="side">Side</button><button data-v="front" data-t="front">Front</button><button data-v="top" data-t="top">Top</button><button data-v="back" data-t="back">Back</button><button data-v="below" data-t="below">Below</button><div class="zoom"><button id="zo" data-a="zoomOut">−</button><button id="zi" data-a="zoomIn">+</button></div></div>
   <div class="cutbar" id="cutbar" hidden><div class="seg" id="axis" role="group" data-a="cutDir"><button data-x="0" data-t="sag" aria-pressed="true"></button><button data-x="1" data-t="cor" aria-pressed="false"></button><button data-x="2" data-t="axi" aria-pressed="false"></button></div><label><span data-t="pos">Position</span><input type="range" id="cpos" min="0" max="100" step="0.5" value="50"></label><div class="seg" id="mode" role="group"><button data-m="0" data-t="tissue" aria-pressed="true"></button><button data-m="1" data-t="mri" aria-pressed="false"></button></div></div>
-  <div class="dock"><button class="play" id="play" data-a="play" aria-label="Play a lifetime"><svg viewBox="0 0 24 24" width="24" aria-hidden="true"><path id="pi" fill="currentColor" d="M8 5v14l11-7z"/></svg></button><div class="ln"><input type="range" id="age" min="20" max="99" value="20" data-a="ageLab" aria-label="Age"><div class="mom" id="mom" aria-hidden="true"></div></div></div>
+  <div class="dock"><button class="play" id="play" data-a="play" aria-label="Play a lifetime"><svg viewBox="0 0 24 24" width="24" aria-hidden="true"><path id="pi" fill="currentColor" d="M8 5v14l11-7z"/></svg></button><div class="ln" id="walk"><svg aria-hidden="true"></svg><b id="wage" aria-hidden="true">20</b><input type="range" id="age" min="10" max="99" value="20" data-a="ageLab" aria-label="Age"></div></div>
  </div>
  <div class="life card" id="life"></div></div>
  <div class="pan">
@@ -636,10 +636,10 @@ Object.assign(REFS,{
 
 Object.assign(T.en,{
  kicker:"Brain, thinking and aging",h1:"Your brain changes.<br><em>Your story is not a graph.</em>",
- intro:"Drag the age line. The brain changes, and the card below it tells you what studies found in the brain, in thinking and in life at that age. Built for curious people, not for diagnoses.",
+ intro:"Walk through a life. Drag the person along the path: the brain changes, and the card below tells you what studies found in the brain, in thinking and in life at that age. Built for curious people, not for diagnoses.",
  nav:["The brain in 3D","What changes, what stays","How fast, and when","Why people differ","What you can change","Questions","How we know"],
- stages:["Before 20","20 to 39","40 to 64","65 and over"],stageA:"Choose a stage of life",prevC:"Previous age card",nextC:"Next age card",
- atAge:a=>`At age ${a}`,lb:["Brain","Thinking","Life"],evid:"Type of evidence",kid:"The 3D brain is an adult brain, so it starts at age 20.",
+ prevC:"Previous age card",nextC:"Next age card",
+ atAge:a=>`At age ${a}`,lb:["Brain","Thinking","Life"],evid:"Type of evidence",kid:"The 3D brain is an adult brain, so it starts at age 20.",kidS:"the 3D brain starts at 20",path:["Growing up","Early adulthood","Midlife","Later life"],
  readT:"How to read these cards",readP:"<p>Every number is an average for a group, not a prediction for one person.</p><p><b>Followed over time:</b> the same people were tested or scanned repeatedly. This is the strongest evidence for change.</p><p><b>Compared age groups:</b> younger and older people were tested once and compared. This is useful, but differences between generations, for example in schooling, can look like aging.</p><p><b>Trial:</b> people were randomly assigned to a programme or a comparison group.</p>",
  chE:"What changes, what stays",chH:"Some things slow down. Many stay, or grow.",chP:"Healthy aging is neither a cliff nor a single score. Some kinds of thinking slow down on average, and many strengths remain and can be used in new ways.",
  ch:[["Often changes, on average","Tasks that reward speed",["Quickly taking in and acting on unfamiliar information [[sal96]]","Holding several new details in mind at once [[har]]","Recalling recent events without cues, on average from about age 60 [[ron]]"],"These are group patterns. Ages and people overlap a lot."],
@@ -672,10 +672,10 @@ Object.assign(T.en,{
 });
 Object.assign(T.fr,{
  kicker:"Cerveau, pensée et vieillissement",h1:"Votre cerveau change.<br><em>Votre histoire n'est pas une courbe.</em>",
- intro:"Faites glisser la ligne d'âge. Le cerveau change, et la carte juste en dessous présente ce que les études ont observé dans le cerveau, la pensée et la vie à cet âge. Pour les curieux, pas pour poser un diagnostic.",
+ intro:"Traversez une vie. Faites avancer le personnage sur le chemin : le cerveau change, et la carte en dessous présente ce que les études ont observé dans le cerveau, la pensée et la vie à cet âge. Pour les curieux, pas pour poser un diagnostic.",
  nav:["Le cerveau en 3D","Ce qui change, ce qui reste","À quel rythme, à quel âge","Des parcours différents","Ce que l'on peut changer","Questions","Comment on le sait"],
- stages:["Avant 20 ans","20 à 39 ans","40 à 64 ans","65 ans et plus"],stageA:"Choisir une étape de la vie",prevC:"Carte précédente",nextC:"Carte suivante",
- atAge:a=>`À ${a} ans`,lb:["Cerveau","Pensée","Vie"],evid:"Type de preuve",kid:"Le cerveau en 3D est celui d'un adulte : il commence à 20 ans.",
+ prevC:"Carte précédente",nextC:"Carte suivante",
+ atAge:a=>`À ${a} ans`,lb:["Cerveau","Pensée","Vie"],evid:"Type de preuve",kid:"Le cerveau en 3D est celui d'un adulte : il commence à 20 ans.",kidS:"le cerveau 3D commence à 20 ans",path:["Grandir","Jeune adulte","Milieu de vie","Grand âge"],
  readT:"Comment lire ces cartes",readP:"<p>Chaque chiffre est la moyenne d'un groupe, pas une prédiction pour une personne.</p><p><b>Suivi dans le temps :</b> les mêmes personnes ont été testées ou scannées plusieurs fois. C'est la preuve la plus solide d'un changement.</p><p><b>Comparaison de groupes d'âge :</b> des personnes jeunes et âgées ont été testées une fois puis comparées. C'est utile, mais des différences entre générations, par exemple de scolarité, peuvent ressembler à du vieillissement.</p><p><b>Essai :</b> les personnes ont été réparties au hasard entre un programme et un groupe de comparaison.</p>",
  chE:"Ce qui change, ce qui reste",chH:"Certaines choses ralentissent. Beaucoup restent, ou progressent.",chP:"Bien vieillir n'est ni une chute ni un score unique. Certaines formes de pensée ralentissent en moyenne, et beaucoup de forces demeurent et peuvent servir autrement.",
  ch:[["Change souvent, en moyenne","Les tâches qui demandent de la vitesse",["Saisir vite une information nouvelle et y réagir [[sal96]]","Garder plusieurs détails nouveaux en tête à la fois [[har]]","Se rappeler sans indice des événements récents, en moyenne à partir de 60 ans environ [[ron]]"],"Ce sont des tendances de groupe. Les âges et les personnes se recoupent beaucoup."],
@@ -715,7 +715,7 @@ const CARDS=[{"a":10,"g":0,"k":["beth","tam","gog","har"],"en":["Ages 10 to 14",
 /* page state, texts and controls */
 var $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 var S={age:20,risk:0,ex:0,ves:0,inside:0,cut:0,head:1,labels:1,cmp:0,axis:0,pos:[50,50,50],mode:0,sel:"hip",lang:"en",wipe:50};
-var brain=null,L=T.en;
+var brain=null,L=T.en,kid=0;
 const DEEP=["hip","amy","ent","tha","cau","put","cc","ven"],ORDER=["fro","par","occ","tem","cer","bst",...DEEP,"ves"];
 const RATE={fro:.38,par:.30,tem:.56,occ:.10,cer:.40,bst:.31,hip:.84,amy:.81,ent:.55,tha:.69,cau:.24,put:.43,cc:.50},VOL={fro:396,par:291,tem:197,occ:100,cer:129,bst:41};
 const RISK={hip:1.5,cc:1.5,occ:2.5,fro:1.15,tem:1.15},SHAPE=y=>y<35?0:y<60?.4+.6*(y-35)/25:1;
@@ -733,15 +733,14 @@ function info(){
   {const c=$("#capb"),v=k==="ven"?(S.age>20?num(ventX(S.age).toFixed(1))+"×":""):k==="ves"||S.age===20?"":pct(keep(k,S.age))||"≈ 0";c.hidden=false;c.innerHTML=`<b>${r[0]}</b> ${v} · ${L.details} ↓`;}
   $("#info").innerHTML=`<h3>${r[0]}</h3><p class="do">${r[1]}</p><p class="ds">${r[2]}</p>${now?`<p class="now${k==="ven"?" up":""}">${now}<small>${L.estNote}</small></p>`:""}<div class="st"><b>${r[3]}</b><span>${cite(r[4])}</span></div><ul>${r[5].map(f=>`<li>${cite(f)}</li>`).join("")}</ul>${mod?`<p class="mod">${cite(mod)}</p>`:""}`;
 }
-function ageText(){$("#agev").textContent=S.age;$("#age").value=S.age;$("#wB").textContent=S.age;const p=pct(whole(S.age));$("#whole").innerHTML=p?`<b>${p}</b> ${L.whole}`:"";$("#age").setAttribute("aria-valuetext",S.age+" "+L.yearsOld);life();}
+function ageText(){$("#agev").textContent=S.age;$("#wB").textContent=S.age;const p=pct(whole(S.age));$("#whole").innerHTML=kid?L.kidS:p?`<b>${p}</b> ${L.whole}`:"";life();walker();}
 /* the age card: same age as the brain, or one of the two cards before 20 */
-let kid=0,shown="";
-function life(){const i=kid?CARDS.findIndex(c=>c.a===kid):CARDS.reduce((m,c,j)=>c.a<=S.age?j:m,0),c=CARDS[i],x=c[S.lang],key=S.lang+i+(kid?"k":"");
-  const eye=kid?`<b>${x[0]}</b>`:`<b>${L.atAge(S.age)}</b> · ${x[0]}`;if(key===shown){$("#life .eye").innerHTML=eye;return;}shown=key;const open=$("#life details")?.open;
-  $("#life").innerHTML=`<div class="lh"><div><p class="eye">${eye}</p><h2>${x[1]}</h2></div><div class="stg" role="group" aria-label="${L.stageA}"><button data-c="${i-1}" data-d="p" aria-label="${L.prevC}" ${i?"":"disabled"}>←</button>${L.stages.map((s,j)=>`<button data-s="${j}" aria-pressed="${c.g===j}">${s}</button>`).join("")}<button data-c="${i+1}" data-d="n" aria-label="${L.nextC}" ${i<CARDS.length-1?"":"disabled"}>→</button></div></div>
+let shown="";
+function life(){const A=kid||S.age,i=CARDS.reduce((m,c,j)=>c.a<=A?j:m,0),c=CARDS[i],x=c[S.lang],key=S.lang+i+(kid?"k":"");
+  const eye=`<b>${L.atAge(A)}</b> · ${x[0]}`;if(key===shown){$("#life .eye").innerHTML=eye;return;}shown=key;const open=$("#life details")?.open;
+  $("#life").innerHTML=`<div class="lh"><div><p class="eye">${eye}</p><h2>${x[1]}</h2></div><div class="stg"><button data-c="${i-1}" data-d="p" aria-label="${L.prevC}" ${i?"":"disabled"}>←</button><button data-c="${i+1}" data-d="n" aria-label="${L.nextC}" ${i<CARDS.length-1?"":"disabled"}>→</button></div></div>
   <div class="l3">${L.lb.map((h,j)=>`<div><h3>${h}</h3><p>${x[2+j]}</p></div>`).join("")}</div><div class="lf"><p><b>${L.evid}${S.lang==="fr"?" :":":"}</b> ${x[5]}. ${cite("[["+c.k.join(";")+"]]")}</p>${kid?`<p>${L.kid}</p>`:""}</div><details ${open?"open":""}><summary>${L.readT}</summary>${L.readP}</details>`;}
-function card(i){const a=CARDS[i].a;if(timer)stop();if(a<20){kid=a;if(S.age!==20)setAge(20,1);else life();}else setAge(a);}
-$("#life").onclick=e=>{const b=e.target.closest("button");if(!b)return;const {s,d}=b.dataset;card(s?CARDS.findIndex(c=>c.g===+s):+b.dataset.c);const f=$(s?`#life [data-s="${s}"]`:`#life [data-d="${d}"]`);if(!f.disabled)f.focus({preventScroll:true});};
+$("#life").onclick=e=>{const b=e.target.closest("button");if(!b)return;const {c,d}=b.dataset;goAge(CARDS[+c].a);const f=$(`#life [data-d="${d}"]`);if(!f.disabled)f.focus({preventScroll:true});};
 function setAge(a,k){if(!k)kid=0;S.age=a;ageText();info();brain&&brain.age();}
 function pick(k,quiet){if(!L.regions[k])return;S.sel=k;if(!quiet){if(DEEP.includes(k)&&!S.inside&&!S.cut)tog("inside",1);if(k==="ves"&&!S.ves)tog("ves",1);}
   info();$$("#chips button,.tag").forEach(b=>b.classList.toggle("on",b.dataset.k===k));brain&&brain.sel();}
@@ -753,9 +752,9 @@ function tog(k,v){S[k]=v===undefined?+!S[k]:+v;$("#"+BTN[k]).setAttribute("aria-
   if(k==="risk"||k==="ex"){ageText();info();brain&&brain.age();}
   $("#hint").style.opacity=0;brain&&brain.vis();}
 function drawWipe(){$("#wipe").style.left=S.wipe+"%";$("#wipe").setAttribute("aria-valuenow",Math.round(S.wipe));brain&&brain.ask();}
-let timer=null;function stop(){clearInterval(timer);timer=null;$("#pi").setAttribute("d","M8 5v14l11-7z");$("#play").setAttribute("aria-label",L.play);}
-function play(to=99,ms=70){if(timer){stop();return;}if(S.age>=to)setAge(20);$("#pi").setAttribute("d","M7 5h4v14H7zM13 5h4v14h-4z");$("#play").setAttribute("aria-label",L.pause);const a0=S.age,t0=performance.now();timer=setInterval(()=>{const a=Math.min(to,a0+Math.floor((performance.now()-t0)/ms));if(a!==S.age)setAge(a);if(a>=to)stop();},ms/2);}
-$("#play").onclick=()=>play();$("#age").oninput=e=>{if(timer)stop();setAge(+e.target.value);};
+var timer=null;function stop(){clearInterval(timer);timer=null;$("#pi").setAttribute("d","M8 5v14l11-7z");$("#play").setAttribute("aria-label",L.play);}
+function play(to=99,ms=85){if(timer){stop();return;}if(S.age>=to||kid)setAge(20);$("#pi").setAttribute("d","M7 5h4v14H7zM13 5h4v14h-4z");$("#play").setAttribute("aria-label",L.pause);const a0=S.age,t0=performance.now();timer=setInterval(()=>{const a=Math.min(to,a0+Math.floor((performance.now()-t0)/ms));if(a!==S.age)setAge(a);if(a>=to){stop();walker();}},ms/2);}
+$("#play").onclick=()=>play();$("#age").oninput=e=>goAge(+e.target.value);
 for(const k in BTN)$("#"+BTN[k]).onclick=()=>{tog(k);if(k==="ves"&&S.ves)pick("ves",1);if(k==="risk"&&S.risk&&!RISK[S.sel])pick("hip",1);if(k==="ex"&&S.ex)pick("hip",1);if((k==="inside"&&!S.inside&&!S.cut||k==="cut"&&!S.cut&&!S.inside)&&DEEP.includes(S.sel))brain&&brain.sel();};
 $("#axis").onclick=e=>{const b=e.target.closest("button");if(!b)return;setCut(+b.dataset.x);};
 function setCut(x,p,view=true){S.axis=x;if(p!==undefined)S.pos[x]=p;$$("#axis button").forEach(q=>q.setAttribute("aria-pressed",+q.dataset.x===x));$("#cpos").value=S.pos[x];brain&&brain.cut(view);}
@@ -779,16 +778,52 @@ $("#quiz").onclick=e=>{const b=e.target.closest("button");if(b&&!b.disabled){ans
 /* a citation opens the source list and goes to its line */
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#r-"]');if(!a)return;e.preventDefault();const li=$(a.getAttribute("href"));$("#srcs").open=true;$$("#refs .on").forEach(x=>x.classList.remove("on"));li.classList.add("on");setTimeout(()=>li.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}),60);});
 $("#jump").onclick=e=>{const a=e.target.closest("a");if(a){e.preventDefault();$(a.getAttribute("href")).scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});}};
+/* A walk through life: the person is the age slider, from 10 to 99. The path stays level on purpose. */
+const WK={w:0,h:112,x:a=>26+(a-10)/89*(WK.w-52),g:x=>78+2.6*Math.sin(x/61)+1.6*Math.sin(x/23+1),last:0,t:0};
+const mix=(a,b,t)=>"#"+[1,3,5].map(i=>Math.round(parseInt(a.substr(i,2),16)*(1-t)+parseInt(b.substr(i,2),16)*t).toString(16).padStart(2,"0")).join("");
+const ramp=(s,a)=>{for(let i=1;i<s.length;i++)if(a<=s[i][0])return mix(s[i-1][1],s[i][1],Math.max(0,(a-s[i-1][0])/(s[i][0]-s[i-1][0])));return s[s.length-1][1];};
+const LEAF=[[10,"#a8d58f"],[25,"#8fc79a"],[33,"#cfd98c"],[41,"#f0b7c4"],[55,"#eeb98a"],[72,"#e9a07a"],[99,"#e8c777"]],HAIR=[[10,"#6b4630"],[42,"#54382a"],[62,"#a9a5a1"],[78,"#f1efeb"],[99,"#ffffff"]];
+function scene(){const s=$("#walk svg"),w=$("#walk").clientWidth;if(!w)return;WK.w=w;s.setAttribute("viewBox",`0 0 ${w} ${WK.h}`);
+  let r=7;const rnd=()=>(r=r*16807%2147483647)/2147483647,line=(f,st=6)=>{let d="";for(let x=0;x<=w+st;x+=st)d+=(d?"L":"M")+x+" "+f(x).toFixed(1);return d;};
+  const hill=(b,a,l,p)=>line(x=>b+a*Math.sin(x/l+p)+a*.4*Math.sin(x/l*2.3+p))+`L${w+6} ${WK.h}L0 ${WK.h}Z`;
+  const ages=w<520?[14.5,27,41,56,72,89]:[12,17.5,25,32.5,40,48,56,64.5,73,82,91.5];
+  const trees=ages.map((a,i)=>{const x=WK.x(a)+6,y=WK.g(x)-1,H=(12+30*Math.pow((a-10)/89,.55)+rnd()*5)*(w<520?.84:1),c=ramp(LEAF,a);let br="",lf="";
+    const grow=(x0,y0,an,len,n)=>{const x1=x0+Math.cos(an)*len,y1=y0-Math.sin(an)*len;br+=`M${x0.toFixed(1)} ${y0.toFixed(1)}L${x1.toFixed(1)} ${y1.toFixed(1)}`;if(!n){lf+=`<circle cx="${x1.toFixed(1)}" cy="${y1.toFixed(1)}" r="${(2.4+H*.085+rnd()*2).toFixed(1)}"/>`;return;}
+      const k=n>1&&a>45?3:2;for(let j=0;j<k;j++)grow(x1,y1,an+(j-(k-1)/2)*(k===3?.62:.85)+(rnd()-.5)*.3,len*(.62+rnd()*.12),n-1);};
+    grow(x,y,Math.PI/2+(rnd()-.5)*.12,H*.44,a<20?1:a<42?2:3);
+    return `<g class="tree" data-a="${a}" style="--c:${c}"><path d="${br}"/><g>${lf}</g></g>`;}).join("");
+  const g=line(WK.g),cut=[20,40,65].map(a=>`<path d="M${WK.x(a)} ${WK.g(WK.x(a))+3}v7"/>`).join("");
+  const lab=w<520?[10,20,40,65,99].map(a=>`<text x="${WK.x(a)}" y="105">${a}</text>`).join(""):[[10,20],[20,40],[40,65],[65,99]].map(([a,b],i)=>`<text x="${(WK.x(a)+WK.x(b))/2}" y="105">${L.path[i]}</text>`).join("");
+  s.innerHTML=`<defs><radialGradient id="wg"><stop offset="0" stop-color="#ffd9a8" stop-opacity=".5"/><stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/></radialGradient><clipPath id="wc"><rect id="wcr" width="0" height="${WK.h}"/></clipPath></defs>
+  <path d="${hill(58,9,97,1)}" fill="#1d3a60"/><path d="${hill(68,6,58,3)}" fill="#234670"/><circle id="wgl" r="58" fill="url(#wg)"/>
+  <path d="${g}L${w+6} ${WK.h}L0 ${WK.h}Z" fill="#152a45"/><path d="${g}" class="pa"/><path d="${g}" class="pb" clip-path="url(#wc)"/><g stroke="#7f96b3" stroke-width="1.5">${cut}</g>${trees}<g class="lb">${lab}</g><g id="wman"></g>`;
+  WK.t=0;walker();}
+function walker(){if(!WK.w)return;const a=kid||S.age,x=WK.x(a),y=WK.g(x)+1,u=a<18?.66+.34*(a-10)/8:1,H=40*u,mv=performance.now()-WK.t<170&&WK.last!==x||timer,ph=x/6.5,sw=mv?Math.sin(ph)*.52:.13;
+  const n1=v=>v.toFixed(1),hip=y-H*.47,sh=y-H*.79,hd=H*.115+(u<1?1:.4),hx=x+H*.02,hy=sh-hd*.92,hair=ramp(HAIR,a);
+  const leg=(q,c)=>{const k=mv?Math.max(0,-q)*.9:.05,kx=x+Math.sin(q+k*.25)*H*.23,ky=hip+Math.cos(q)*H*.23,fx=kx+Math.sin(q-k)*H*.23,fy=Math.min(y-1.2*u,ky+Math.cos(q-k)*H*.23);return `<path d="M${n1(x)} ${n1(hip)}L${n1(kx)} ${n1(ky)}L${n1(fx)} ${n1(fy)}" stroke="${c}" stroke-width="${n1(4*u)}"/><path d="M${n1(fx)} ${n1(fy)}h${n1(2.8*u)}" stroke="#f6efe6" stroke-width="${n1(2.7*u)}"/>`;};
+  const arm=(q,c)=>{const ex=x+Math.sin(q)*H*.17,ey=sh+2.2*u+Math.cos(q)*H*.17;return `<path d="M${n1(x)} ${n1(sh+2.2*u)}L${n1(ex)} ${n1(ey)}L${n1(ex+Math.sin(q+.45)*H*.14)} ${n1(ey+Math.cos(q+.45)*H*.14)}" stroke="${c}" stroke-width="${n1(2.9*u)}"/><circle cx="${n1(ex+Math.sin(q+.45)*H*.155)}" cy="${n1(ey+Math.cos(q+.45)*H*.155)}" r="${n1(1.55*u)}" fill="#f3cdb4" stroke="none"/>`;};
+  const st=mv?sw:.2;
+  $("#wman").innerHTML=`<g fill="none" stroke-linecap="round" stroke-linejoin="round">${arm(mv?sw:-.18,"#a64c3e")}${leg(-st,"#5f86b5")}${leg(st,"#8fb2dc")}${a<20?`<rect x="${n1(x-7.6*u)}" y="${n1(sh+.6)}" width="${n1(6*u)}" height="${n1(H*.25)}" rx="${n1(2.4*u)}" fill="#f0c36a"/>`:""}<path d="M${n1(x)} ${n1(hip-.5)}L${n1(x+.5)} ${n1(sh+2.6*u)}" stroke="#e58d7b" stroke-width="${n1(7.2*u)}"/>${arm(mv?-sw:.12,"#c96a58")}</g><path d="M${n1(hx)} ${n1(sh+1)}V${n1(hy)}" stroke="#e8bb9f" stroke-width="${n1(2.6*u)}"/><circle cx="${n1(hx)}" cy="${n1(hy)}" r="${n1(hd)}" fill="#f3cdb4"/><path d="M${n1(hx+hd*.82)} ${n1(hy-.4)}l${n1(hd*.38)} ${n1(hd*.34)}l${n1(-hd*.4)} ${n1(hd*.14)}Z" fill="#f3cdb4"/><path d="M${n1(hx-hd*.55)} ${n1(hy+hd*.78)}A${n1(hd*1.1)} ${n1(hd*1.1)} 0 1 1 ${n1(hx+hd*.8)} ${n1(hy-hd*.72)}Q${n1(hx+hd*.25)} ${n1(hy-hd*.45)} ${n1(hx-hd*.08)} ${n1(hy-hd*.1)}Q${n1(hx-hd*.12)} ${n1(hy+hd*.45)} ${n1(hx-hd*.55)} ${n1(hy+hd*.78)}Z" fill="${hair}"/>`;
+  $("#wgl").setAttribute("cx",x);$("#wgl").setAttribute("cy",y-22);$("#wcr").setAttribute("width",x);$$("#walk .tree").forEach(t=>t.classList.toggle("on",+t.dataset.a<=a+.5));
+  const b=$("#wage");b.textContent=a;b.style.left=Math.max(24,Math.min(WK.w-24,x))+"px";b.style.top=hy-hd-30+"px";
+  if(WK.last!==x){WK.last=x;WK.t=performance.now();clearTimeout(WK.q);WK.q=setTimeout(walker,190);}
+  const n=$("#age");n.value=a;n.setAttribute("aria-valuetext",a+" "+L.yearsOld);}
+/* ages 10 to 19 have a card, while the adult 3D brain waits at 20 */
+function goAge(a){a=Math.max(10,Math.min(99,Math.round(a)));if(timer)stop();if(a<20){kid=a;if(S.age!==20)setAge(20,1);else ageText();}else setAge(a);}
+{const w=$("#walk");let on=0;const to=e=>{const r=w.getBoundingClientRect();const a=10+(e.clientX-r.left-26)/(WK.w-52)*89;goAge(a);};
+ w.onpointerdown=e=>{on=1;w.classList.add("on");w.classList.remove("kb");w.setPointerCapture(e.pointerId);to(e);$("#age").focus({preventScroll:true});e.preventDefault();};w.onpointermove=e=>{if(on)to(e);};w.onpointerup=w.onpointercancel=()=>{on=0;w.classList.remove("on");};
+ $("#age").addEventListener("keydown",()=>w.classList.add("kb"));$("#age").addEventListener("keyup",e=>{if(e.key==="Tab")w.classList.add("kb");});$("#age").addEventListener("blur",()=>w.classList.remove("kb"));
+ let lw=0;new ResizeObserver(()=>{if(w.clientWidth!==lw){lw=w.clientWidth;scene();}}).observe(w);}
+
 /* language */
 function lang(l){S.lang=l;L=T[l];document.documentElement.lang=l;try{localStorage.setItem("bw-lang",l);}catch(e){}
   $("#len").setAttribute("aria-pressed",l==="en");$("#lfr").setAttribute("aria-pressed",l==="fr");
   $$("[data-t]").forEach(e=>{if(typeof L[e.dataset.t]==="string")e.innerHTML=cite(L[e.dataset.t]);});$$("[data-a]").forEach(e=>e.setAttribute("aria-label",L[e.dataset.a]));
-  $("#mom").innerHTML=[24,38,52,67,85].map((a,i)=>`<span style="left:${(a-20)/79*100}%">${L.moments[i]}</span>`).join("");
   $("#chips").innerHTML=ORDER.map(k=>`<button data-k="${k}">${L.regions[k][0]}</button>`).join("");
   const rv=[.84,.81,.69,.56,.55,.43,.40,.38,.35,.31,.24];$("#bars").innerHTML=L.rates.map((n,i)=>`<div class="bar"><span>${n}</span><i style="width:${rv[i]/.84*100}%"></i><b>${num(rv[i].toFixed(2))}${l==="fr"?" ":""}%</b></div>`).join("");
   $("#big").innerHTML=L.big.map(b=>`<div><strong>${b[0]}</strong>${cite(b[1])}</div>`).join("");
   $("#tl").innerHTML=[5.9,14.4,28.7,55].map((a,i)=>`<b style="left:${a}%">${[6,14,29,"50+"][i]}</b>`).join("");$("#evs").innerHTML=L.evs.map(e=>`<p>${e}</p>`).join("");
-  const sp=l==="fr"?" ":"";$("#jump").innerHTML=L.nav.map((n,i)=>`<a href="#s${i+1}">${n}</a>`).join("");
+  scene();$("#jump").innerHTML=L.nav.map((n,i)=>`<a href="#s${i+1}">${n}</a>`).join("");
   $("#ch").innerHTML=L.ch.map(c=>`<div class="card"><p class="eye">${c[0]}</p><h3>${c[1]}</h3><ul>${c[2].map(x=>`<li>${cite(x)}</li>`).join("")}</ul><p>${c[3]}</p></div>`).join("");
   $("#val").innerHTML=L.vaL.map((v,i)=>`<span style="--c:${["#b04a3a","#4a6fa5","#78977a"][i]}">${v}</span>`).join("");$("#vas").setAttribute("aria-label",L.vaN);
   $("#qa").innerHTML=[0,1].map(h=>`<div>${L.qa.map((q,i)=>i%2===h?`<details ${i<2?"open":""}><summary>${q[0]}</summary><p>${cite(q[1])}</p></details>`:"").join("")}</div>`).join("");
