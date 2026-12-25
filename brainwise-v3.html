@@ -27,9 +27,10 @@ section{padding:68px 0;scroll-margin-top:70px}section.alt{background:var(--stage
 </head>
 <body>
 <style>
-.top{background:linear-gradient(115deg,var(--paper),var(--panel) 68%);border-bottom:1px solid var(--rule);margin-bottom:16px}.top>.wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 24px;align-items:center;padding:16px 0 14px}.jump{border-top:1px solid var(--rule);background:var(--panel)}.jump .wrap{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none}.jump a{flex:none;padding:10px 0;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none}.jump a:hover{color:var(--accent)}.top h1{margin-top:8px;font-size:clamp(34px,3.75vw,50px);text-wrap:wrap}
+.top{background:linear-gradient(115deg,var(--paper),var(--panel) 68%);border-bottom:1px solid var(--rule);margin-bottom:16px}.top>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px 48px;align-items:end;padding:20px 0 18px}.rt{display:grid;gap:12px}.rt .lang{justify-self:end}.jump{border-top:1px solid var(--rule);background:var(--panel)}.jump .wrap{display:flex;gap:4px 24px;overflow-x:auto;scrollbar-width:none}.jump a{flex:none;padding:10px 0;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none}.jump a:hover{color:var(--accent)}.top h1{margin-top:8px;font-size:clamp(34px,3.75vw,50px);text-wrap:wrap}.top p.in{margin:0;color:var(--muted);font-size:18px;line-height:1.5;border-left:2px solid var(--accent);padding:4px 0 4px 20px}
 .lang{display:flex;background:var(--mist);padding:4px;border-radius:8px}.lang button{border:0;background:none;border-radius:5px;min-width:44px;min-height:36px;font-weight:600;font-size:14px}.lang button[aria-pressed=true]{background:var(--panel);color:var(--navy);box-shadow:0 1px 4px #00000018}
-@media(max-width:560px){.top>.wrap{position:relative;grid-template-columns:minmax(0,1fr)}.top .eye{padding-right:112px;min-height:44px;display:flex;align-items:center}.top h1{margin-top:4px}.rt{position:absolute;right:0;top:14px}}
+@media(max-width:900px){.top>.wrap{grid-template-columns:minmax(0,1fr)}.rt .lang{justify-self:start;grid-row:2}}
+@media(max-width:560px){.top>.wrap{position:relative}.top .eye{padding-right:112px;min-height:44px;display:flex;align-items:center}.top h1{margin-top:4px}.rt .lang{position:absolute;grid-row:auto;right:0;top:14px}}
 .stage{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:16px;align-items:start;padding-bottom:40px}.pk{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:4px 0 2px}.nm{position:relative;display:flex;align-items:center;gap:10px;border-radius:8px}.nm i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--mist);color:var(--navy);display:grid;place-items:center;transition:background .2s}.nm:hover i{background:var(--navy);color:var(--panel)}.nm select{position:absolute;inset:-6px;width:calc(100% + 12px);height:calc(100% + 12px);opacity:0;cursor:pointer;font-size:16px}.nm:has(select:focus-visible){outline:3px solid var(--primary);outline-offset:4px}#reg .eye{display:flex;justify-content:space-between;gap:12px}#pkn{color:var(--muted);letter-spacing:.04em}
 @media(max-width:960px){.stage{grid-template-columns:minmax(0,1fr)}.stage .box{position:relative;top:0}}
 .box{border:1px solid var(--rule);box-shadow:0 12px 35px -26px #1e3a5f;position:relative;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#0f1d31;color:#eef3f9}
@@ -61,7 +62,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;backgroun
 
 </style>
 <header class="top"><div class="wrap"><div><p class="eye" data-t="kicker"></p><h1 data-t="h1">Your brain changes<br><em>Keep exploring</em></h1></div>
-<div class="rt"><div class="lang" role="group" aria-label="Language / Langue"><button id="len" aria-pressed="true" lang="en" aria-label="English">EN</button><button id="lfr" aria-pressed="false" lang="fr" aria-label="Français">FR</button></div></div></div>
+<div class="rt"><div class="lang" role="group" aria-label="Language / Langue"><button id="len" aria-pressed="true" lang="en" aria-label="English">EN</button><button id="lfr" aria-pressed="false" lang="fr" aria-label="Français">FR</button></div><p class="in" data-t="intro"></p></div></div>
 <nav class="jump" aria-label="Brainwise"><div class="wrap" id="jump"></div></nav></header>
 <main>
 <style>
@@ -267,6 +268,7 @@ const REFS={
 
 const T={en:{
  crumb:"← Back to Brainwise",kicker:"The aging brain in 3D",h1:"Your brain ages unevenly.<br><em>Watch it, fold by fold.</em>",mythE:"Common beliefs",actE:"Blood vessels and beyond",quizE:"Five questions",howE:"Method and limits",refE:"Sources",sig:"an invitation to understand your brain.",
+ intro:"Some regions shrink steadily after midlife, others barely change. Drag the age line, turn the brain, cut it open, and tap any part to see what studies of healthy adults measured.",
  load:"Loading the brain…",noGL:"Your browser cannot show the 3D brain, but everything else on this page works.",
  yearsOld:"years old",whole:"whole brain, estimated",vs:"vs age 20",
  side:"Side",front:"Front",top:"Top",back:"Back",below:"Below",zoomIn:"Zoom in",zoomOut:"Zoom out",
@@ -345,6 +347,7 @@ const T={en:{
  foot:"For education only, not medical advice. If you are worried about memory or thinking, talk to a doctor."
 },fr:{
  crumb:"← Retour à Brainwise",kicker:"Le vieillissement du cerveau en 3D",h1:"Votre cerveau vieillit inégalement.<br><em>Suivez‑le, pli par pli.</em>",mythE:"Idées reçues",actE:"Vaisseaux et autres facteurs",quizE:"Cinq questions",howE:"Méthode et limites",refE:"Sources",sig:"une invitation à comprendre votre cerveau.",
+ intro:"Certaines régions diminuent régulièrement après le milieu de la vie, d'autres changent à peine. Faites glisser la ligne d'âge, tournez le cerveau, ouvrez‑le et touchez une région pour voir ce que les études ont mesuré chez des adultes en bonne santé.",
  load:"Chargement du cerveau…",noGL:"Votre navigateur ne peut pas afficher le cerveau en 3D, mais tout le reste de la page fonctionne.",
  yearsOld:"ans",whole:"cerveau entier, estimation",vs:"par rapport à 20 ans",
  side:"Profil",front:"Face",top:"Dessus",back:"Arrière",below:"Dessous",zoomIn:"Agrandir",zoomOut:"Réduire",
@@ -632,6 +635,7 @@ Object.assign(REFS,{"sab": ["Sabia et al., 2021", "Sabia, S., Fayosse, A., Dumur
 
 Object.assign(T.en,{
  kicker:"Brain, thinking and aging",h1:"Your brain changes<br><em>Keep exploring</em>",
+ intro:"Walk through a life. Drag the person along the path: the brain changes, and the card below tells you what studies found in the brain, in cognition and in life at that age. Built for curious people, not for diagnoses.",
  nav:["The brain in 3D","Across the lifespan","What makes a difference","How we know","Questions","Test yourself","Feedback"],
  prevC:"Previous age card",nextC:"Next age card",
  atAge:a=>`At age ${a}`,lb:["Brain","Thinking","Life"],evid:"Type of evidence",kid:"The 3D brain is an adult brain, so it starts at age 20.",kidS:"the 3D brain starts at 20",path:["Growing up","Early adulthood","Midlife","Later life"],
@@ -673,6 +677,7 @@ Object.assign(T.en,{
 });
 Object.assign(T.fr,{
  kicker:"Cerveau, pensée et vieillissement",h1:"Votre cerveau change<br><em>Continuez à explorer</em>",
+ intro:"Traversez une vie. Faites avancer le personnage sur le chemin : le cerveau change, et la carte en dessous présente ce que les études ont observé dans le cerveau, la cognition et la vie à cet âge. Pour les curieux, pas pour poser un diagnostic.",
  nav:["Le cerveau en 3D","Au fil de la vie","Ce qui fait la différence","Comment on le sait","Questions","Testez‑vous","Votre avis"],
  prevC:"Carte précédente",nextC:"Carte suivante",
  atAge:a=>`À ${a} ans`,lb:["Cerveau","Pensée","Vie"],evid:"Type de preuve",kid:"Le cerveau en 3D est celui d'un adulte : il commence à 20 ans.",kidS:"le cerveau 3D commence à 20 ans",path:["Grandir","Jeune adulte","Milieu de vie","Grand âge"],
