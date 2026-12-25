@@ -40,9 +40,10 @@ section{padding:68px 0;scroll-margin-top:70px}section.alt{background:var(--stage
 #gl,#wires{position:absolute;inset:0;width:100%;height:100%;display:block}#wires{pointer-events:none}#wires line{stroke:#fff;stroke-opacity:.6;stroke-width:1.2}#wires circle{fill:#fff}
 #load{position:absolute;inset:0;display:grid;place-items:end center;background:url(/images/brainwise-start.jpg) center/auto 100% no-repeat;text-align:center;padding:24px;color:#c3d0e0;pointer-events:none}
 .age{position:absolute;left:18px;top:12px;pointer-events:none;text-shadow:0 1px 10px #0f1d31}.age b{font-family:var(--serif);font-weight:400;font-size:clamp(46px,6vw,72px);line-height:1;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}.age span{font-size:15px;color:#c9d5e4}.age div{font-size:14px;color:#c9d5e4;margin-top:2px}.age div b{font:700 16px "Source Sans 3",sans-serif;letter-spacing:0}
-.views{position:absolute;right:12px;top:12px;display:flex;gap:6px}
-.views button,.fl{min-height:40px;min-width:44px;padding:4px 12px;border-radius:8px;border:1px solid #ffffff2e;background:#152a45cc;color:#eef3f9;font-size:14px}.views button:hover{background:#b04a3a}.zoom{display:flex;gap:6px}.zoom button{font-size:20px;line-height:1}
-@media(max-width:700px){.views{position:static;padding:8px 10px 0;background:#152a45;overflow-x:auto}.views button{min-height:44px;flex:none}}
+.views{position:absolute;right:12px;top:12px;display:flex;flex-direction:column;gap:6px}
+.views button,.fl{min-height:40px;min-width:44px;padding:4px 12px;border-radius:8px;border:1px solid #ffffff2e;background:#152a45cc;color:#eef3f9;font-size:14px}@media(hover:hover){.views button:hover{background:#b04a3a}}.zoom{display:flex;gap:6px}.zoom button{flex:1;min-width:38px;padding:4px 0;font-size:20px;line-height:1}#fsb{display:grid;place-items:center}
+@media(max-width:700px){.views{position:static;flex-direction:row;padding:8px 10px 0;background:#152a45;overflow-x:auto}.views button{min-height:44px;flex:none}.zoom button{min-width:44px}#fsb{position:absolute;right:10px;top:10px}}
+.box.fs{position:fixed;inset:0;z-index:50;border:0;border-radius:0}.box.fs .view,.box.fs .view.low{flex:1 1 0;height:auto;min-height:0;max-height:none;touch-action:none}.box.fs #capb{display:none}html:has(.box.fs){overflow:hidden}
 .tag{position:absolute;left:0;top:0;border:1px solid #ffffff3d;background:#12253ed9;color:#fff;border-radius:6px;padding:5px 9px;font-size:14px;line-height:1.2;white-space:nowrap;min-height:30px}.tag:hover,.tag.on{background:#b04a3a;border-color:#f0b5a8}
 @media(max-width:560px){.tag{font-size:12px;padding:6px 7px}}
 #tip{position:absolute;pointer-events:none;background:#fff;color:#22282b;border-radius:6px;padding:4px 9px;font-size:14px;font-weight:700;transform:translate(14px,-120%);white-space:nowrap}
@@ -53,7 +54,7 @@ section{padding:68px 0;scroll-margin-top:70px}section.alt{background:var(--stage
 .cutbar{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 14px;background:#1a3252;font-size:14px}.seg{display:flex;border:1px solid #ffffff2e;border-radius:8px;overflow:hidden}.seg button{border:0;background:none;color:#eef3f9;min-height:44px;padding:4px 12px;font-size:14px}.seg button[aria-pressed=true]{background:#eef3f9;color:#13253d;font-weight:700}.cutbar label{flex:1 1 180px;display:flex;align-items:center;gap:12px}.cutbar label span{flex:none}
 input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;background:none}
 .dock{display:flex;gap:10px;align-items:center;padding:6px 10px 6px 12px;background:#152a45}.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:#e58d7b;color:#2a120d;display:grid;place-items:center}.dock .ln{flex:1}#walk{position:relative;height:112px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;border-radius:10px;overflow:hidden}#walk.on{cursor:grabbing}#walk svg{position:absolute;inset:0;width:100%;height:100%;display:block}#walk input{position:absolute;inset:0;height:100%;opacity:0;pointer-events:none}#walk.kb{outline:3px solid #9bbce0;outline-offset:-3px}#wage{position:absolute;transform:translateX(-50%);background:#fff;color:#13253d;border-radius:12px;padding:1px 10px;font-size:15px;line-height:23px;font-variant-numeric:tabular-nums;box-shadow:0 2px 10px #0006;pointer-events:none;white-space:nowrap}#wage::before{content:"‹ "}#wage::after{content:" ›"}#wage::before,#wage::after{color:#b04a3a;font-weight:700}.pa,.pb{fill:none;stroke-width:3;stroke-linecap:round;stroke:#5d7797;stroke-dasharray:1 7}.pb{stroke:#ffd9a8;stroke-dasharray:none}.lb text{font:600 13px "Source Sans 3",sans-serif;fill:#c9d5e4;text-anchor:middle}.tree path{fill:none;stroke:#4d6787;stroke-width:1.7;stroke-linecap:round;transition:stroke .35s}.tree g{fill:#3c5879;opacity:.75;transition:fill .35s,opacity .35s}.tree.on path{stroke:#c9ab8e}.tree.on g{fill:var(--c);opacity:.94}
-.tw{position:relative;z-index:3}#tour{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(440px,calc(100% - 24px));background:#fff;color:#33393c;border-radius:12px;padding:16px 18px;box-shadow:0 12px 40px #0009;font-size:16px;line-height:1.45}#tour h3{color:#1a2332;font-size:24px;margin-bottom:4px}#tour p{margin:0 0 12px}#tour .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#tour .r small{margin-right:auto;color:#626b71;font-size:14px}#tour button{min-height:44px;padding:6px 14px;border-radius:8px;border:1px solid #d8dde3;background:#fff;color:#22282b;font-size:15px}#tour .go{background:#b04a3a;border-color:#b04a3a;color:#fff;font-weight:700}
+.tw{position:relative;z-index:3}#tour{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);width:min(360px,calc(100% - 24px));background:#0f1d3199;-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);border:1px solid #ffffff38;color:#eef3f9;border-radius:12px;padding:12px 14px;font-size:15px;line-height:1.4}#tour h3{color:#fff;font-size:20px;margin-bottom:3px}#tour p{margin:0 0 9px}#tour .r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#tour .r small{margin-right:auto;color:#dbe5f1;font-size:13px}#tour button{min-height:40px;padding:4px 12px;border-radius:8px;border:1px solid #ffffff4d;background:#ffffff14;color:#fff;font-size:14px}#tour .go{background:#b04a3a;border-color:#b04a3a;color:#fff;font-weight:700}
 .pan{display:flex;flex-direction:column;gap:16px}.ctl,.info{border:1px solid var(--rule);border-radius:14px;background:var(--panel);padding:18px 20px}.ctl{background:var(--paper)}.ctl h3{font:700 12px/1.3 "Source Sans 3",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}.ctl .g+.g{margin-top:14px}
 .tg{display:flex;flex-wrap:wrap;gap:7px}.tg button{min-height:44px;padding:6px 13px;border-radius:6px;border:1px solid var(--rule);background:var(--panel);font-size:15px}.tg button:hover{border-color:var(--primary)}.tg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:var(--panel)}
 .tourb{width:100%;min-height:48px;border-radius:6px;border:0;background:var(--accent);color:light-dark(#fff,#2a120d);font-weight:600;margin-bottom:14px}
@@ -83,7 +84,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;backgroun
    <button id="capb" hidden></button>
   </div>
   <div class="tw"><div id="tour" hidden role="dialog" aria-live="polite"></div></div>
-  <div class="views" id="views"><button data-v="side" data-t="side">Side</button><button data-v="front" data-t="front">Front</button><button data-v="top" data-t="top">Top</button><button data-v="back" data-t="back">Back</button><button data-v="below" data-t="below">Below</button><div class="zoom"><button id="zo" data-a="zoomOut">−</button><button id="zi" data-a="zoomIn">+</button></div></div>
+  <div class="views" id="views"><button id="fsb" data-a="full" aria-label="Full screen"><svg viewBox="0 0 24 24" width="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path id="fsi" d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></svg></button><button data-v="side" data-t="side">Side</button><button data-v="front" data-t="front">Front</button><button data-v="top" data-t="top">Top</button><button data-v="back" data-t="back">Back</button><button data-v="below" data-t="below">Below</button><div class="zoom"><button id="zo" data-a="zoomOut">−</button><button id="zi" data-a="zoomIn">+</button></div></div>
   <div class="cutbar" id="cutbar" hidden><div class="seg" id="axis" role="group" data-a="cutDir"><button data-x="0" data-t="sag" aria-pressed="true"></button><button data-x="1" data-t="cor" aria-pressed="false"></button><button data-x="2" data-t="axi" aria-pressed="false"></button></div><label><span data-t="pos">Position</span><input type="range" id="cpos" min="0" max="100" step="0.5" value="50"></label><div class="seg" id="mode" role="group"><button data-m="0" data-t="tissue" aria-pressed="true"></button><button data-m="1" data-t="mri" aria-pressed="false"></button></div></div>
   <div class="dock"><button class="play" id="play" data-a="play" aria-label="Play a lifetime"><svg viewBox="0 0 24 24" width="24" aria-hidden="true"><path id="pi" fill="currentColor" d="M8 5v14l11-7z"/></svg></button><div class="ln" id="walk"><svg aria-hidden="true"></svg><b id="wage" aria-hidden="true">20</b><input type="range" id="age" min="10" max="99" value="20" data-a="ageLab" aria-label="Age"></div></div>
  </div>
@@ -273,7 +274,7 @@ const T={en:{
  intro:"Some regions shrink steadily after midlife, others barely change. Drag the age line, turn the brain, cut it open, and tap any part to see what studies of healthy adults measured.",
  load:"Loading the brain…",noGL:"Your browser cannot show the 3D brain, but everything else on this page works.",
  yearsOld:"years old",whole:"whole brain, estimated",vs:"vs age 20",
- side:"Side",front:"Front",top:"Top",back:"Back",below:"Below",zoomIn:"Zoom in",zoomOut:"Zoom out",
+ side:"Side",front:"Front",top:"Top",back:"Back",below:"Below",full:"Full screen",fullX:"Exit full screen",zoomIn:"Zoom in",zoomOut:"Zoom out",
  hint:"drag to turn, tap a region",tourBtn:"Take the tour",
  show:"Show",head:"Head",ves:"Blood vessels",inside:"See inside",cut:"Cut open",labels:"Labels",compare:"Compare with 20",
  whatif:"What if",risk:"Vascular and metabolic risks",ex:"Regular aerobic exercise",
@@ -352,7 +353,7 @@ const T={en:{
  intro:"Certaines régions diminuent régulièrement après le milieu de la vie, d'autres changent à peine. Faites glisser la ligne d'âge, tournez le cerveau, ouvrez‑le et touchez une région pour voir ce que les études ont mesuré chez des adultes en bonne santé.",
  load:"Chargement du cerveau…",noGL:"Votre navigateur ne peut pas afficher le cerveau en 3D, mais tout le reste de la page fonctionne.",
  yearsOld:"ans",whole:"cerveau entier, estimation",vs:"par rapport à 20 ans",
- side:"Profil",front:"Face",top:"Dessus",back:"Arrière",below:"Dessous",zoomIn:"Agrandir",zoomOut:"Réduire",
+ side:"Profil",front:"Face",top:"Dessus",back:"Arrière",below:"Dessous",full:"Plein écran",fullX:"Quitter le plein écran",zoomIn:"Agrandir",zoomOut:"Réduire",
  hint:"glissez pour tourner, touchez une région",tourBtn:"Visite guidée",
  show:"Afficher",head:"Tête",ves:"Vaisseaux",inside:"Voir l'intérieur",cut:"Ouvrir",labels:"Noms",compare:"Comparer à 20 ans",
  whatif:"Et si",risk:"Risques vasculaires et métaboliques",ex:"Exercice d'endurance régulier",
@@ -788,6 +789,14 @@ function tour(i){if(timer)stop();step=i;const t=$("#tour");if(i<0||i>=STEPS.leng
 $("#tour").onclick=e=>{const b=e.target.closest("button");if(b)tour(+b.dataset.g);};$("#tour").onpointerdown=e=>e.stopPropagation();
 $("#capb").onclick=()=>$("#reg").scrollIntoView({behavior:"smooth",block:"start"});
 $("#tourb").onclick=()=>{$("#view").scrollIntoView({block:"nearest"});tour(0);};
+/* full screen: the browser's own where it works. On iPad and iPhone a downward swipe would close it while turning the brain, so there the panel fills the browser window. */
+{const box=$(".box"),b=$("#fsb"),fr=window.frameElement,apple=/iPad|iPhone/.test(navigator.userAgent)||navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1;let y=0;
+  const draw=()=>{const on=box.classList.contains("fs");$("#fsi").setAttribute("d",on?"M4 9h5V4M20 9h-5V4M4 15h5v5M20 15h-5v5":"M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5");b.dataset.a=on?"fullX":"full";b.setAttribute("aria-label",L[b.dataset.a]);b.title=L[b.dataset.a];};
+  const fill=on=>{if(on===box.classList.contains("fs"))return;const w=fr?parent:window;box.classList.toggle("fs",on);if(fr&&(!on||!document.fullscreenElement))fr.classList.toggle("fs",on);if(!on)for(const t of[0,250])setTimeout(()=>w.scrollTo({top:y,behavior:"instant"}),t);draw();};
+  b.onclick=()=>{if(box.classList.contains("fs")){if(document.fullscreenElement)document.exitFullscreen();else fill(false);return;}y=(fr?parent:window).scrollY;
+    if(apple||!box.requestFullscreen)fill(true);else box.requestFullscreen().then(()=>fill(true),()=>fill(true));};
+  document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement)fill(false);});
+  document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(document.fullscreenElement)document.exitFullscreen();else fill(false);});}
 /* quiz: an invitation first, then one question at a time */
 let qi=-1,ans=[];
 function quiz(focus){const Q=L.quiz,n=Q.length,el=$("#quiz");$("#squiz h2").textContent=qi<0?L.quizH:L.quizOn;$("#squiz .lead").hidden=qi>=0;
@@ -928,7 +937,7 @@ $("#len").onclick=()=>lang("en");$("#lfr").onclick=()=>lang("fr");$("#rs").oncha
 {let l="en";try{l=localStorage.getItem("bw-lang")||l;}catch(e){}if(location.hash==="#fr")l="fr";if(location.hash==="#en")l="en";lang(l==="fr"?"fr":"en");}
 
 /* the 3D file is large, so it comes after the words are on screen */
-{const go=()=>setTimeout(()=>{const s=document.createElement("script");s.src="brainwise-brain.js?v=1";s.onerror=()=>{$("#load").textContent=L.noGL;$("#load").dataset.t="noGL";};document.body.append(s);},0);document.readyState==="complete"?go():addEventListener("load",go);}
+{const go=()=>setTimeout(()=>{const s=document.createElement("script");s.src="brainwise-brain.js?v=2";s.onerror=()=>{$("#load").textContent=L.noGL;$("#load").dataset.t="noGL";};document.body.append(s);},0);document.readyState==="complete"?go():addEventListener("load",go);}
 
 </script>
 </body>
