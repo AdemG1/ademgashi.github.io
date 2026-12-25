@@ -91,7 +91,7 @@ input[type=range]{width:100%;height:44px;margin:0;accent-color:#e58d7b;backgroun
  <div class="pan">
   <div class="ctl"><button class="tourb" id="tourb" data-t="tourBtn">Take the tour</button>
    <div class="g"><h3 data-t="show">Show</h3><div class="tg"><button id="tcmp" data-t="compare" aria-pressed="false">Compare with 20</button><button id="tin" data-t="inside" aria-pressed="false">See inside</button><button id="tcut" data-t="cut" aria-pressed="false">Cut open</button><button id="tves" data-t="ves" aria-pressed="false">Blood vessels</button><button id="thead" data-t="head" aria-pressed="true">Head</button><button id="tlab" data-t="labels" aria-pressed="true">Labels</button></div></div>
-   <div class="g"><h3 data-t="whatif">What if</h3><div class="tg"><button id="trisk" data-t="risk" aria-pressed="false">High blood pressure</button><button id="tex" data-t="ex" aria-pressed="false">Regular aerobic exercise</button></div><p class="note" style="margin:8px 0 0" data-t="whatifNote"></p></div></div>
+   <div class="g"><h3 data-t="whatif">What if</h3><div class="tg"><button id="trisk" data-t="risk" aria-pressed="false">Vascular and metabolic risks</button><button id="tex" data-t="ex" aria-pressed="false">Regular aerobic exercise</button></div><p class="note" style="margin:8px 0 0" data-t="whatifNote"></p></div></div>
   <div class="info" id="reg"><p class="eye"><span data-t="pkE"></span><span id="pkn"></span></p><div class="pk"><div class="nm"><h3 id="rn"></h3><i aria-hidden="true"><svg viewBox="0 0 24 24" width="16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></i><select id="rs" data-a="pkA"></select></div><div class="stg"><button id="rp" data-a="pkP">←</button><button id="rx" data-a="pkX">→</button></div></div><div id="info"></div></div>
  </div>
 </div>
@@ -256,6 +256,7 @@ respect to Slicer.
 /* All words on the page, in English and French. [[key]] becomes a citation. */
 const REFS={
  beth:["Bethlehem et al., 2022","Bethlehem, R. A. I., Seidlitz, J., White, S. R., et al. (2022). Brain charts for the human lifespan. Nature, 604, 525–533.","10.1038/s41586-022-04554-y"],
+ cox:["Cox et al., 2019","Cox, S. R., Lyall, D. M., Ritchie, S. J., et al. (2019). Associations between vascular risk factors and brain MRI indices in UK Biobank. European Heart Journal, 40(28), 2290–2300.","10.1093/eurheartj/ehz100"],
  deb:["Debette & Markus, 2010","Debette, S., & Markus, H. S. (2010). The clinical importance of white matter hyperintensities on brain magnetic resonance imaging: systematic review and meta-analysis. BMJ, 341, c3666.","10.1136/bmj.c3666"],
  eri:["Erickson et al., 2011","Erickson, K. I., Voss, M. W., Prakash, R. S., et al. (2011). Exercise training increases size of hippocampus and improves memory. PNAS, 108(7), 3017–3022.","10.1073/pnas.1015950108"],
  fjell:["Fjell et al., 2009","Fjell, A. M., Walhovd, K. B., Fennema-Notestine, C., et al. (2009). One-year brain atrophy evident in healthy aging. Journal of Neuroscience, 29(48), 15223–15231.","10.1523/JNEUROSCI.3252-09.2009"],
@@ -275,14 +276,14 @@ const T={en:{
  side:"Side",front:"Front",top:"Top",back:"Back",below:"Below",zoomIn:"Zoom in",zoomOut:"Zoom out",
  hint:"drag to turn, tap a region",tourBtn:"Take the tour",
  show:"Show",head:"Head",ves:"Blood vessels",inside:"See inside",cut:"Cut open",labels:"Labels",compare:"Compare with 20",
- whatif:"What if",risk:"High blood pressure",ex:"Regular aerobic exercise",
+ whatif:"What if",risk:"Vascular and metabolic risks",ex:"Regular aerobic exercise",
  whatifNote:"“What if” shows the direction of effects reported in studies, not their exact size.",
  cutDir:"Direction",sag:"Side to side",cor:"Front to back",axi:"Top to bottom",pos:"Position",tissue:"Tissue",mri:"MRI scan",
  play:"Play a lifetime",pause:"Pause",ageLab:"Age",
  moments:["first job","family","midlife","retiring","late life"],
  estNow:(a,p)=>`At ${a}, about <b>${p}</b> compared with age 20`,estSame:a=>`At ${a}, about the <b>same size</b> as at age 20`,estVen:(a,x)=>`At ${a}, about <b>${x} times</b> as large as at age 20`,
  estNote:"Estimate from average yearly rates. It does not predict any one person.",
- modRisk:"High blood pressure on: vascular risk was linked to faster shrinkage here. The size drawn is an illustration.",
+ modRisk:"Risks on: high blood pressure, diabetes, high LDL cholesterol and high body mass index (BMI). People with more vascular risk factors had less gray matter on average [[cox]]. The size drawn is an illustration.",
  modEx:"Exercise on: after one year of walking the hippocampus grew by about 2%, against shrinkage of about 1.4% with stretching [[eri]]. What happens over decades is not known.",
  details:"details",
  regions:{
@@ -308,7 +309,7 @@ const T={en:{
    ["Studies disagree: over one year in adults over 60 the change was small and not reliable, 0.24% [[fjell]]. The drawing uses this lower value.","It was the only region where age trends differed between women and men [[raz05]]."]],
   put:["Putamen","smooth movement","Part of the basal ganglia: starting and tuning movements, and learning skills.","0.43%","average yearly shrinkage, ages 60 to 91 [[fjell]]",["Earlier work found a faster rate, 0.73% a year [[razrod]]."]],
   cc:["Corpus callosum","the bridge","About 10 cm of insulated fibers that link the two hemispheres of the brain.","≈ 29","age in years when the brain's white matter volume peaks [[beth]]",
-   ["In middle-aged and older adults it shrank faster in people with high blood pressure [[raz10]].","White matter can also develop small damaged spots, called hyperintensities, which predict stroke, dementia and death [[deb]]. Turn on high blood pressure and see inside to find them in orange."]],
+   ["In middle-aged and older adults it shrank faster in people with high blood pressure [[raz10]].","White matter can also develop small damaged spots, called hyperintensities, which predict stroke, dementia and death [[deb]]. Turn on vascular and metabolic risks and see inside to find them in orange."]],
   ven:["Ventricles","fluid-filled spaces","Fluid-filled spaces deep in the brain. As tissue shrinks, they grow.","+4.4%","average yearly growth of the lateral ventricles, ages 60 to 91 [[fjell]]",
    ["Growth is about 0.4% a year in samples under 40 and about 4.3% in samples over 70 [[razrod]].","Their volume stays flat until about 30, then rises, faster from the sixth decade [[beth]]."]],
   ves:["Blood vessels","fuel lines","Arteries (red) bring oxygen and sugar to every region; veins (blue) carry blood back to the heart.","3.3×","higher risk of stroke in people with white matter hyperintensities, a sign of small vessel damage [[deb]]",
@@ -354,14 +355,14 @@ const T={en:{
  side:"Profil",front:"Face",top:"Dessus",back:"Arrière",below:"Dessous",zoomIn:"Agrandir",zoomOut:"Réduire",
  hint:"glissez pour tourner, touchez une région",tourBtn:"Visite guidée",
  show:"Afficher",head:"Tête",ves:"Vaisseaux",inside:"Voir l'intérieur",cut:"Ouvrir",labels:"Noms",compare:"Comparer à 20 ans",
- whatif:"Et si",risk:"Hypertension",ex:"Exercice d'endurance régulier",
+ whatif:"Et si",risk:"Risques vasculaires et métaboliques",ex:"Exercice d'endurance régulier",
  whatifNote:"« Et si » montre le sens des effets rapportés par les études, pas leur ampleur exacte.",
  cutDir:"Direction",sag:"D'un côté à l'autre",cor:"D'avant en arrière",axi:"De haut en bas",pos:"Position",tissue:"Tissu",mri:"IRM",
  play:"Parcourir une vie",pause:"Pause",ageLab:"Âge",
  moments:["1er emploi","famille","mi‑vie","retraite","grand âge"],
  estNow:(a,p)=>`À ${a} ans, environ <b>${p}</b> par rapport à 20 ans`,estSame:a=>`À ${a} ans, à peu près la <b>même taille</b> qu'à 20 ans`,estVen:(a,x)=>`À ${a} ans, environ <b>${x} fois</b> le volume mesuré à 20 ans`,
  estNote:"Estimation à partir de taux annuels moyens. Elle ne prédit l'évolution d'aucune personne.",
- modRisk:"Hypertension activée : le risque vasculaire a été associé ici à une diminution plus rapide. L'ampleur dessinée est une illustration.",
+ modRisk:"Risques activés : hypertension, diabète, cholestérol LDL élevé et indice de masse corporelle (IMC) élevé. Les personnes qui cumulaient plus de facteurs de risque vasculaire avaient en moyenne moins de matière grise [[cox]]. L'ampleur dessinée est une illustration.",
  modEx:"Exercice activé : après un an de marche, l'hippocampe a grandi d'environ 2 %, contre une diminution d'environ 1,4 % avec des étirements [[eri]]. L'effet sur plusieurs décennies n'est pas connu.",
  details:"détails",
  regions:{
@@ -387,7 +388,7 @@ const T={en:{
    ["Les études divergent : sur un an, après 60 ans, le changement était faible et non fiable, 0,24 % [[fjell]]. Le dessin utilise cette valeur basse.","C'est la seule région où l'effet de l'âge différait entre femmes et hommes [[raz05]]."]],
   put:["Putamen","gestes fluides","Une partie des ganglions de la base : lancer et ajuster les mouvements, apprendre des gestes.","0,43 %","diminution annuelle moyenne, de 60 à 91 ans [[fjell]]",["Des travaux antérieurs trouvaient un taux plus rapide, 0,73 % par an [[razrod]]."]],
   cc:["Corps calleux","le pont","Environ 10 cm de fibres isolées qui relient les deux hémisphères du cerveau.","≈ 29","âge en années où le volume de matière blanche culmine [[beth]]",
-   ["Chez les adultes d'âge moyen et âgés, il diminuait plus vite en cas d'hypertension [[raz10]].","La matière blanche peut aussi développer de petites lésions, les hyperintensités, qui prédisent AVC, démence et décès [[deb]]. Activez l'hypertension et regardez à l'intérieur : elles apparaissent en orange."]],
+   ["Chez les adultes d'âge moyen et âgés, il diminuait plus vite en cas d'hypertension [[raz10]].","La matière blanche peut aussi développer de petites lésions, les hyperintensités, qui prédisent AVC, démence et décès [[deb]]. Activez les risques vasculaires et métaboliques et regardez à l'intérieur : elles apparaissent en orange."]],
   ven:["Ventricules","cavités remplies de liquide","Des cavités remplies de liquide au centre du cerveau. Quand le tissu diminue, elles grandissent.","+4,4 %","croissance annuelle moyenne des ventricules latéraux, de 60 à 91 ans [[fjell]]",
    ["La croissance est d'environ 0,4 % par an dans les groupes de moins de 40 ans et d'environ 4,3 % dans ceux de plus de 70 ans [[razrod]].","Leur volume reste stable jusque vers 30 ans, puis augmente, plus vite à partir de la cinquantaine [[beth]]."]],
   ves:["Vaisseaux sanguins","lignes d'alimentation","Les artères (rouge) apportent oxygène et sucre à chaque région ; les veines (bleu) ramènent le sang au cœur.","3,3×","risque d'AVC plus élevé en présence d'hyperintensités de la matière blanche, signe d'atteinte des petits vaisseaux [[deb]]",
