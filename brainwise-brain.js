@@ -150,8 +150,8 @@ function labels(){if(!S.labels||S.cmp)return;cp.copy(cam.position);root.worldToL
   const b=tags[k],g=ln[k];if(!p){b.style.display=g.style.display="none";continue;}b.style.display=g.style.display="";t3.fromArray(p);root.localToWorld(t3);t3.project(cam);const x=(t3.x+1)/2*W,y=(1-t3.y)/2*H;if(!b._w){b._w=b.offsetWidth;b._h=b.offsetHeight;}all.push({k,x,y,b,g});}
  {const xs=all.map(q=>q.x).sort((a,b)=>a-b),md=all.length>3?(xs[(xs.length-1)>>1]+xs[xs.length>>1])/2:W/2;for(const q of all)cols[q.x<md?0:1].push(q);}
  const rp=104/(cur.d*Math.tan(13*D2))*H/2,cx=W/2;
- cols.forEach((c,s)=>{if(!c.length)return;c.sort((a,b)=>a.y-b.y);const gap=(c[0].b._h||30)+(small?4:9),top=s?(small?22:78):small?92:120;let y0=top;const lo=H-(small?74:44);c.forEach(q=>{q.ly=Math.max(q.y-(small?0:8),y0);y0=q.ly+gap;});for(let i=c.length-1,m=lo;i>=0;i--){c[i].ly=Math.min(c[i].ly,m);m=c[i].ly-gap;}
-  for(const q of c){const w=q.b._w;let lx=s?Math.min(Math.max(cx+rp*.98,q.x+18),(W-8)-w):Math.max(Math.min(cx-rp*.98-w,q.x-18-w),8);q.b.style.transform=`translate(${lx.toFixed(1)}px,${(q.ly-q.b._h/2).toFixed(1)}px)`;const l=q.g.firstChild,o=q.g.lastChild,ex=s?lx:lx+w;l.setAttribute("x1",q.x);l.setAttribute("y1",q.y);l.setAttribute("x2",ex);l.setAttribute("y2",q.ly);o.setAttribute("cx",q.x);o.setAttribute("cy",q.y);}});}
+ cols.forEach((c,s)=>{if(!c.length)return;c.sort((a,b)=>a.y-b.y);const gap=(c[0].b._h||30)+(small?4:9),top=s?(small?78:30):small?92:120;let y0=top;const lo=H-(small?74:44);c.forEach(q=>{q.ly=Math.max(q.y-(small?0:8),y0);y0=q.ly+gap;});for(let i=c.length-1,m=lo;i>=0;i--){c[i].ly=Math.min(c[i].ly,m);m=c[i].ly-gap;}
+  for(const q of c){const w=q.b._w;let lx=s?Math.min(Math.max(cx+rp*.98,q.x+18),rim-w):Math.max(Math.min(cx-rp*.98-w,q.x-18-w),8);q.b.style.transform=`translate(${lx.toFixed(1)}px,${(q.ly-q.b._h/2).toFixed(1)}px)`;const l=q.g.firstChild,o=q.g.lastChild,ex=s?lx:lx+w;l.setAttribute("x1",q.x);l.setAttribute("y1",q.y);l.setAttribute("x2",ex);l.setAttribute("y2",q.ly);o.setAttribute("cx",q.x);o.setAttribute("cy",q.y);}});}
 /* ---- draw ---- */
 let slow=0,pr=1;
 function render(){if(S.cmp){const x=W*S.wipe/100;R.setScissorTest(true);R.setScissor(0,0,x,H);apply(20);R.render(scene,cam);R.setScissor(x,0,W-x,H);apply(S.age);R.render(scene,cam);R.setScissorTest(false);}else{apply(S.age);R.render(scene,cam);}}
@@ -159,7 +159,8 @@ function loop(t){asked=false;const dt=Math.min(60,t-last||16);last=t;const q=win
  const y=cur.y*D2,p=cur.p*D2;t3.set(0,cur.c,cur.f);cam.position.set(Math.sin(y)*Math.cos(p),Math.sin(p),Math.cos(y)*Math.cos(p)).multiplyScalar(cur.d).add(t3);cam.lookAt(t3);cam.updateMatrixWorld();root.updateMatrixWorld();
  const t0=performance.now();render();labels();
  if(m>.03||moving){if(dt>45)slow++;if(slow>24&&pr>1){pr=1;slow=-1e9;R.setPixelRatio(pr);R.setSize(W,H,false);}ask();}}
-function resize(){W=view.clientWidth;H=view.clientHeight;pr=slow<-1e6?1:Math.min(devicePixelRatio||1,W<560?2:2);R.setPixelRatio(pr);R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();for(const k of LK)tags[k]._w=0;$("#wires").setAttribute("viewBox",`0 0 ${W} ${H}`);ask();}
+let rim=0;
+function resize(){W=view.clientWidth;H=view.clientHeight;{const v=$("#views");rim=getComputedStyle(v).position==="absolute"?W-v.offsetWidth-22:W-8;}pr=slow<-1e6?1:Math.min(devicePixelRatio||1,W<560?2:2);R.setPixelRatio(pr);R.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();for(const k of LK)tags[k]._w=0;$("#wires").setAttribute("viewBox",`0 0 ${W} ${H}`);ask();}
 const ro=new ResizeObserver(resize);ro.observe(view);
 /* ---- touch, mouse, keys ---- */
 const rc=new H3.Raycaster(),ms=new H3.Vector2(),pts=new Map();let mv=0,pd=0;
